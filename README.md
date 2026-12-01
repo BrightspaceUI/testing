@@ -229,6 +229,20 @@ it('should drag & drop', async() => {
 });
 ```
 
+To drag an element by an offset using the mouse (e.g. for resizing, dragging sliders, etc.), use `dragElemBy(elem, offsetX, offsetY, completeDrag)`. The drag starts from the center of the element and moves in small increments to mimic a real user. By default the mouse button is released at the end; if you need to assert mid-drag, pass `false` for `completeDrag`.
+
+```javascript
+import { dragElemBy } from '@brightspace-ui/testing';
+
+it('should resize', async() => {
+  const elem = await fixture(...);
+  await dragElemBy(elem, 20); // drag 20 pixels right
+  await dragElemBy(elem, 0, 20); // drag 20 pixels down
+  await dragElemBy(elem, -10, -10); // drag 10 pixels left and up
+  // do assertions
+});
+```
+
 ### Using the Keyboard
 
 To place focus on an element using the keyboard, use `focusElem(elem)`. Doing so will trigger its `:focus-visible` CSS pseudo-class.
