@@ -28,7 +28,7 @@ jobs:
           cache: 'npm'
           d2l-registry-token: ${{ secrets.D2L_PACKAGE_REGISTRY_AUTH_TOKEN }}
       - name: Semantic Release
-        uses: BrightspaceUI/actions/semantic-release@semantic-release-beta-test
+        uses: BrightspaceUI/actions/semantic-release@main
         with:
           GITHUB_TOKEN: ${{ secrets.D2L_RELEASE_TOKEN }}
           NPM: true
