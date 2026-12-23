@@ -1,5 +1,5 @@
-import { chai } from '@open-wc/testing';
 import { Assertion } from 'chai';
+import { chai } from '@open-wc/testing';
 /* eslint-disable no-invalid-this, prefer-arrow-callback */
 chai.Assertion.overwriteMethod('announced', function() {
 	return async function() {

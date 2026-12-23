@@ -1,4 +1,4 @@
-import './announced.js'
+import './announced.js';
 import './axe.js';
 import './vdiff.js';
 
