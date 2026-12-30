@@ -60,6 +60,6 @@
     "lit": "^2 || ^3",
     "pixelmatch": "^8",
     "pngjs": "^7",
-    "rollup": "^4"
+    "rollup": "^5"
   }
 }
